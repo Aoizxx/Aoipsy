@@ -1,0 +1,24 @@
+{
+  "name": "psyaoi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "psyAoi · 312心理学统考个人学习知识库（VitePress + Vue3 纯静态站点）",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "data:build": "node scripts/build-data.mjs",
+    "data:verify": "node scripts/verify-data.mjs",
+    "docs:dev": "vitepress dev .",
+    "docs:build": "npm run data:build && vitepress build .",
+    "docs:preview": "vitepress preview ."
+  },
+  "dependencies": {
+    "echarts": "^5.6.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}

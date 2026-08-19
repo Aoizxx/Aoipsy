@@ -1,0 +1,29 @@
+{
+ "title": "psyAoi · 312心理学统考知识库",
+ "description": "个人备考 312 心理学专业基础综合的学习知识库：大纲、背诵重点、真题题库、考点归纳、答题模板、人物理论、闪卡与错题本。",
+ "githubUser": "Aoizxx",
+ "repo": "psyAoi",
+ "url": "https://Aoizxx.github.io/Aoipsy/",
+ "author": "psyAoi",
+ "startDate": "2026-01-01",
+ "score": {
+  "total": 300,
+  "minutes": 180
+ },
+ "stats": {
+  "subjects": 7,
+  "knowledge_points": 152,
+  "chapters": 40,
+  "questions": 401,
+  "figures": 90,
+  "templates": 14,
+  "outline_items": 274,
+  "exam_years": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2025
+  ]
+ }
+}

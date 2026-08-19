@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "tags": [
+    { "id": "tg-school", "name": "心理学流派", "children": ["构造主义", "机能主义", "行为主义", "格式塔", "精神分析", "人本主义", "认知主义", "新行为主义"] },
+    { "id": "tg-theory", "name": "理论类型", "children": ["学习理论", "动机理论", "情绪理论", "人格理论", "智力理论", "发展理论", "记忆理论", "注意理论"] },
+    { "id": "tg-exp", "name": "经典实验", "children": ["实验范式", "反应时", "心理物理法", "信号检测论", "脑成像技术"] },
+    { "id": "tg-method", "name": "研究方法", "children": ["实验设计", "统计方法", "测量方法", "研究设计"] },
+    { "id": "tg-type", "name": "题型", "children": ["单选题", "多选题", "简答题", "综合题"] }
+  ],
+  "importanceLevels": [
+    { "stars": 5, "label": "★★★★★", "text": "必须熟练背诵+应用", "priority": 1 },
+    { "stars": 4, "label": "★★★★", "text": "重点掌握，可考主观题", "priority": 2 },
+    { "stars": 3, "label": "★★★", "text": "理解+选择能答对", "priority": 3 },
+    { "stars": 2, "label": "★★", "text": "了解即可", "priority": 4 }
+  ]
+}

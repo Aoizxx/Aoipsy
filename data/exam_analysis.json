@@ -1,0 +1,1243 @@
+{
+ "years": [
+  {
+   "year": 2010,
+   "total": 83,
+   "types": {
+    "单选": 53,
+    "多选": 9,
+    "简答": 5,
+    "综合": 3
+   },
+   "subjects": {
+    "普通心理学": 39,
+    "实验心理学": 8,
+    "心理统计": 6,
+    "教育心理学": 4,
+    "发展心理学": 3,
+    "心理测量": 2
+   },
+   "hasStems": false
+  },
+  {
+   "year": 2011,
+   "total": 83,
+   "types": {
+    "单选": 53,
+    "多选": 7,
+    "简答": 5,
+    "综合": 3
+   },
+   "subjects": {
+    "普通心理学": 32,
+    "心理测量": 8,
+    "实验心理学": 7,
+    "心理统计": 5,
+    "发展心理学": 3,
+    "教育心理学": 3,
+    "社会心理学": 2
+   },
+   "hasStems": false
+  },
+  {
+   "year": 2012,
+   "total": 83,
+   "types": {
+    "单选": 55,
+    "多选": 8,
+    "简答": 5,
+    "综合": 3
+   },
+   "subjects": {
+    "普通心理学": 30,
+    "实验心理学": 9,
+    "心理统计": 8,
+    "心理测量": 6,
+    "发展心理学": 5,
+    "教育心理学": 4,
+    "社会心理学": 1
+   },
+   "hasStems": false
+  },
+  {
+   "year": 2013,
+   "total": 83,
+   "types": {
+    "单选": 60,
+    "多选": 9,
+    "简答": 5,
+    "综合": 3
+   },
+   "subjects": {
+    "普通心理学": 30,
+    "心理统计": 12,
+    "实验心理学": 10,
+    "心理测量": 8,
+    "发展心理学": 5,
+    "社会心理学": 3,
+    "教育心理学": 1
+   },
+   "hasStems": false
+  },
+  {
+   "year": 2014,
+   "total": 83,
+   "types": {
+    "单选": 53,
+    "多选": 9,
+    "简答": 5,
+    "综合": 3
+   },
+   "subjects": {
+    "普通心理学": 34,
+    "实验心理学": 10,
+    "心理测量": 5,
+    "心理统计": 4,
+    "社会心理学": 3,
+    "教育心理学": 3,
+    "发展心理学": 3
+   },
+   "hasStems": false
+  },
+  {
+   "year": 2015,
+   "total": 83,
+   "types": {
+    "单选": 58,
+    "多选": 7,
+    "简答": 5,
+    "综合": 3
+   },
+   "subjects": {
+    "普通心理学": 32,
+    "实验心理学": 16,
+    "心理统计": 10,
+    "心理测量": 4,
+    "教育心理学": 2,
+    "发展心理学": 1
+   },
+   "hasStems": false
+  },
+  {
+   "year": 2016,
+   "total": 83,
+   "types": {
+    "单选": 56,
+    "多选": 10,
+    "简答": 5,
+    "综合": 3
+   },
+   "subjects": {
+    "普通心理学": 31,
+    "心理统计": 10,
+    "实验心理学": 9,
+    "发展心理学": 6,
+    "心理测量": 5,
+    "教育心理学": 3,
+    "社会心理学": 2
+   },
+   "hasStems": false
+  },
+  {
+   "year": 2017,
+   "total": 83,
+   "types": {
+    "单选": 62,
+    "多选": 9,
+    "简答": 5,
+    "综合": 3
+   },
+   "subjects": {
+    "普通心理学": 37,
+    "实验心理学": 13,
+    "心理统计": 7,
+    "发展心理学": 4,
+    "心理测量": 4,
+    "社会心理学": 3,
+    "教育心理学": 3
+   },
+   "hasStems": false
+  },
+  {
+   "year": 2018,
+   "total": 83,
+   "types": {
+    "单选": 55,
+    "多选": 8,
+    "简答": 5,
+    "综合": 3
+   },
+   "subjects": {
+    "普通心理学": 35,
+    "实验心理学": 9,
+    "心理统计": 8,
+    "发展心理学": 4,
+    "心理测量": 4,
+    "教育心理学": 3
+   },
+   "hasStems": false
+  },
+  {
+   "year": 2019,
+   "total": 83,
+   "types": {
+    "单选": 51,
+    "多选": 8,
+    "简答": 5,
+    "综合": 3
+   },
+   "subjects": {
+    "普通心理学": 34,
+    "心理测量": 8,
+    "实验心理学": 7,
+    "心理统计": 6,
+    "发展心理学": 2,
+    "教育心理学": 1,
+    "社会心理学": 1
+   },
+   "hasStems": false
+  },
+  {
+   "year": 2020,
+   "total": 79,
+   "types": {
+    "单选": 62,
+    "多选": 9,
+    "简答": 5,
+    "综合": 3
+   },
+   "subjects": {
+    "普通心理学": 41,
+    "心理统计": 15,
+    "实验心理学": 9,
+    "社会心理学": 5,
+    "发展心理学": 4,
+    "教育心理学": 3,
+    "心理测量": 2
+   },
+   "hasStems": true
+  },
+  {
+   "year": 2021,
+   "total": 78,
+   "types": {
+    "单选": 60,
+    "多选": 10,
+    "简答": 5,
+    "综合": 3
+   },
+   "subjects": {
+    "普通心理学": 47,
+    "心理统计": 11,
+    "实验心理学": 10,
+    "心理测量": 4,
+    "发展心理学": 3,
+    "社会心理学": 3
+   },
+   "hasStems": true
+  },
+  {
+   "year": 2022,
+   "total": 83,
+   "types": {
+    "单选": 65,
+    "多选": 10,
+    "简答": 5,
+    "综合": 3
+   },
+   "subjects": {
+    "普通心理学": 41,
+    "心理统计": 15,
+    "实验心理学": 11,
+    "社会心理学": 6,
+    "发展心理学": 6,
+    "心理测量": 3,
+    "教育心理学": 1
+   },
+   "hasStems": true
+  },
+  {
+   "year": 2023,
+   "total": 83,
+   "types": {
+    "单选": 65,
+    "多选": 10,
+    "简答": 5,
+    "综合": 3
+   },
+   "subjects": {
+    "普通心理学": 43,
+    "心理统计": 12,
+    "实验心理学": 11,
+    "心理测量": 7,
+    "发展心理学": 5,
+    "社会心理学": 3,
+    "教育心理学": 2
+   },
+   "hasStems": true
+  },
+  {
+   "year": 2024,
+   "total": 83,
+   "types": {
+    "单选": 0,
+    "多选": 0,
+    "简答": 0,
+    "综合": 0
+   },
+   "subjects": {},
+   "hasStems": false
+  },
+  {
+   "year": 2025,
+   "total": 78,
+   "types": {
+    "单选": 60,
+    "多选": 10,
+    "简答": 4,
+    "综合": 4
+   },
+   "subjects": {
+    "普通心理学": 45,
+    "心理统计": 12,
+    "实验心理学": 8,
+    "发展心理学": 5,
+    "社会心理学": 4,
+    "心理测量": 3,
+    "教育心理学": 1
+   },
+   "hasStems": true
+  }
+ ],
+ "highFreq": [
+  {
+   "kpId": "kp-124",
+   "subject": "心理统计",
+   "chapter": "描述统计",
+   "title": "差异量数",
+   "count": 29,
+   "importance": 4,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-126",
+   "subject": "心理统计",
+   "chapter": "描述统计",
+   "title": "相关量数",
+   "count": 24,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-127",
+   "subject": "心理统计",
+   "chapter": "推断统计",
+   "title": "推断统计数学基础",
+   "count": 20,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-047",
+   "subject": "普通心理学",
+   "chapter": "人格",
+   "title": "精神分析人格理论",
+   "count": 19,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-025",
+   "subject": "普通心理学",
+   "chapter": "思维",
+   "title": "概念",
+   "count": 18,
+   "importance": 3,
+   "years": [
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-106",
+   "subject": "实验心理学",
+   "chapter": "变量与设计",
+   "title": "心理学实验变量",
+   "count": 18,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-131",
+   "subject": "心理统计",
+   "chapter": "推断统计",
+   "title": "方差分析ANOVA",
+   "count": 18,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-009",
+   "subject": "普通心理学",
+   "chapter": "意识和注意",
+   "title": "注意概述",
+   "count": 15,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-037",
+   "subject": "普通心理学",
+   "chapter": "动机需要意志",
+   "title": "动机理论",
+   "count": 15,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-023",
+   "subject": "普通心理学",
+   "chapter": "记忆",
+   "title": "遗忘",
+   "count": 14,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-021",
+   "subject": "普通心理学",
+   "chapter": "记忆",
+   "title": "短时记忆与工作记忆",
+   "count": 12,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  },
+  {
+   "kpId": "kp-036",
+   "subject": "普通心理学",
+   "chapter": "动机需要意志",
+   "title": "动机概述",
+   "count": 11,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-056",
+   "subject": "社会心理学",
+   "chapter": "社会影响",
+   "title": "社会影响",
+   "count": 11,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-133",
+   "subject": "心理统计",
+   "chapter": "推断统计",
+   "title": "一元线性回归",
+   "count": 11,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-141",
+   "subject": "心理测量",
+   "chapter": "心理测量基本理论",
+   "title": "效度",
+   "count": 11,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-013",
+   "subject": "普通心理学",
+   "chapter": "感觉",
+   "title": "视觉",
+   "count": 10,
+   "importance": 4,
+   "years": [
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-027",
+   "subject": "普通心理学",
+   "chapter": "思维",
+   "title": "问题解决",
+   "count": 10,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-012",
+   "subject": "普通心理学",
+   "chapter": "感觉",
+   "title": "感觉概述",
+   "count": 9,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-142",
+   "subject": "心理测量",
+   "chapter": "心理测量基本理论",
+   "title": "项目分析",
+   "count": 9,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  },
+  {
+   "kpId": "kp-045",
+   "subject": "普通心理学",
+   "chapter": "人格",
+   "title": "人格特质理论",
+   "count": 8,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-053",
+   "subject": "社会心理学",
+   "chapter": "社会思维",
+   "title": "社会思维-归因",
+   "count": 8,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-058",
+   "subject": "发展心理学",
+   "chapter": "发展心理学概述",
+   "title": "研究设计",
+   "count": 8,
+   "importance": 4,
+   "years": [
+    2020,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-111",
+   "subject": "实验心理学",
+   "chapter": "反应时法",
+   "title": "反应时技术",
+   "count": 8,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-114",
+   "subject": "实验心理学",
+   "chapter": "心理物理学方法",
+   "title": "信号检测论",
+   "count": 8,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-123",
+   "subject": "心理统计",
+   "chapter": "描述统计",
+   "title": "集中量数",
+   "count": 8,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  },
+  {
+   "kpId": "kp-140",
+   "subject": "心理测量",
+   "chapter": "心理测量基本理论",
+   "title": "信度",
+   "count": 8,
+   "importance": 5,
+   "years": [
+    2021,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-112",
+   "subject": "实验心理学",
+   "chapter": "心理物理学方法",
+   "title": "阈限测量",
+   "count": 7,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-003",
+   "subject": "普通心理学",
+   "chapter": "心理学概述",
+   "title": "主要流派",
+   "count": 6,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-125",
+   "subject": "心理统计",
+   "chapter": "描述统计",
+   "title": "相对量数",
+   "count": 6,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-139",
+   "subject": "心理测量",
+   "chapter": "心理测量基本理论",
+   "title": "测量误差",
+   "count": 6,
+   "importance": 4,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  },
+  {
+   "kpId": "kp-042",
+   "subject": "普通心理学",
+   "chapter": "能力",
+   "title": "智力理论",
+   "count": 5,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022
+   ]
+  },
+  {
+   "kpId": "kp-078",
+   "subject": "发展心理学",
+   "chapter": "青少年心理发展",
+   "title": "青少年自我发展",
+   "count": 5,
+   "importance": 5,
+   "years": [
+    2021,
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-079",
+   "subject": "发展心理学",
+   "chapter": "青少年心理发展",
+   "title": "青少年道德发展",
+   "count": 5,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-107",
+   "subject": "实验心理学",
+   "chapter": "变量与设计",
+   "title": "实验设计类型",
+   "count": 5,
+   "importance": 5,
+   "years": [
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-108",
+   "subject": "实验心理学",
+   "chapter": "变量与设计",
+   "title": "实验研究效度",
+   "count": 5,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-134",
+   "subject": "心理统计",
+   "chapter": "推断统计",
+   "title": "卡方检验",
+   "count": 5,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-143",
+   "subject": "心理测量",
+   "chapter": "心理测量基本理论",
+   "title": "项目反应理论IRT",
+   "count": 5,
+   "importance": 4,
+   "years": [
+    2021,
+    2022,
+    2023
+   ]
+  },
+  {
+   "kpId": "kp-014",
+   "subject": "普通心理学",
+   "chapter": "感觉",
+   "title": "听觉",
+   "count": 4,
+   "importance": 4,
+   "years": [
+    2021,
+    2022,
+    2023
+   ]
+  },
+  {
+   "kpId": "kp-019",
+   "subject": "普通心理学",
+   "chapter": "记忆",
+   "title": "记忆概述",
+   "count": 4,
+   "importance": 4,
+   "years": [
+    2020,
+    2021,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-022",
+   "subject": "普通心理学",
+   "chapter": "记忆",
+   "title": "长时记忆",
+   "count": 4,
+   "importance": 4,
+   "years": [
+    2020,
+    2023
+   ]
+  },
+  {
+   "kpId": "kp-035",
+   "subject": "普通心理学",
+   "chapter": "情绪情感",
+   "title": "情绪理论",
+   "count": 4,
+   "importance": 5,
+   "years": [
+    2020,
+    2022,
+    2023
+   ]
+  },
+  {
+   "kpId": "kp-054",
+   "subject": "社会心理学",
+   "chapter": "社会态度",
+   "title": "社会思维-社会态度",
+   "count": 4,
+   "importance": 5,
+   "years": [
+    2020,
+    2022,
+    2023
+   ]
+  },
+  {
+   "kpId": "kp-113",
+   "subject": "实验心理学",
+   "chapter": "心理物理学方法",
+   "title": "心理量表法",
+   "count": 4,
+   "importance": 4,
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  },
+  {
+   "kpId": "kp-138",
+   "subject": "心理测量",
+   "chapter": "心理测量基本理论",
+   "title": "经典测量理论CTT",
+   "count": 4,
+   "importance": 5,
+   "years": [
+    2021,
+    2022
+   ]
+  },
+  {
+   "kpId": "kp-151",
+   "subject": "心理测量",
+   "chapter": "心理测验及其应用",
+   "title": "常用心理测验-人格",
+   "count": 4,
+   "importance": 5,
+   "years": [
+    2021,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-002",
+   "subject": "普通心理学",
+   "chapter": "心理学概述",
+   "title": "研究方法",
+   "count": 3,
+   "importance": 4,
+   "years": [
+    2020,
+    2022,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-020",
+   "subject": "普通心理学",
+   "chapter": "记忆",
+   "title": "感觉记忆",
+   "count": 3,
+   "importance": 3,
+   "years": [
+    2020,
+    2021
+   ]
+  },
+  {
+   "kpId": "kp-049",
+   "subject": "普通心理学",
+   "chapter": "人格",
+   "title": "气质",
+   "count": 3,
+   "importance": 4,
+   "years": [
+    2020,
+    2021
+   ]
+  },
+  {
+   "kpId": "kp-103",
+   "subject": "教育心理学",
+   "chapter": "知识的学习",
+   "title": "学习迁移",
+   "count": 3,
+   "importance": 5,
+   "years": [
+    2020,
+    2022
+   ]
+  },
+  {
+   "kpId": "kp-130",
+   "subject": "心理统计",
+   "chapter": "推断统计",
+   "title": "t检验",
+   "count": 3,
+   "importance": 5,
+   "years": [
+    2020,
+    2021,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-135",
+   "subject": "心理统计",
+   "chapter": "推断统计",
+   "title": "非参数检验",
+   "count": 3,
+   "importance": 4,
+   "years": [
+    2022,
+    2023,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-152",
+   "subject": "心理测量",
+   "chapter": "心理测验及其应用",
+   "title": "其他常用测验",
+   "count": 3,
+   "importance": 4,
+   "years": [
+    2020,
+    2022,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-005",
+   "subject": "普通心理学",
+   "chapter": "生物学基础",
+   "title": "神经系统",
+   "count": 2,
+   "importance": 4,
+   "years": [
+    2021,
+    2022
+   ]
+  },
+  {
+   "kpId": "kp-015",
+   "subject": "普通心理学",
+   "chapter": "知觉",
+   "title": "知觉概述与特性",
+   "count": 2,
+   "importance": 5,
+   "years": [
+    2020,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-026",
+   "subject": "普通心理学",
+   "chapter": "思维",
+   "title": "推理",
+   "count": 2,
+   "importance": 4,
+   "years": [
+    2021
+   ]
+  },
+  {
+   "kpId": "kp-033",
+   "subject": "普通心理学",
+   "chapter": "情绪情感",
+   "title": "种类",
+   "count": 2,
+   "importance": 4,
+   "years": [
+    2020,
+    2021
+   ]
+  },
+  {
+   "kpId": "kp-050",
+   "subject": "普通心理学",
+   "chapter": "人格",
+   "title": "性格",
+   "count": 2,
+   "importance": 4,
+   "years": [
+    2021,
+    2022
+   ]
+  },
+  {
+   "kpId": "kp-070",
+   "subject": "发展心理学",
+   "chapter": "婴儿心理发展",
+   "title": "婴儿社会性发展-依恋",
+   "count": 2,
+   "importance": 5,
+   "years": [
+    2020,
+    2022
+   ]
+  },
+  {
+   "kpId": "kp-128",
+   "subject": "心理统计",
+   "chapter": "推断统计",
+   "title": "参数估计",
+   "count": 2,
+   "importance": 4,
+   "years": [
+    2022,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-136",
+   "subject": "心理统计",
+   "chapter": "推断统计",
+   "title": "多元统计初步",
+   "count": 2,
+   "importance": 3,
+   "years": [
+    2021,
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-145",
+   "subject": "心理测量",
+   "chapter": "心理测验及其应用",
+   "title": "测验编制技术",
+   "count": 2,
+   "importance": 4,
+   "years": [
+    2023
+   ]
+  },
+  {
+   "kpId": "kp-148",
+   "subject": "心理测量",
+   "chapter": "心理测验及其应用",
+   "title": "测验常模",
+   "count": 2,
+   "importance": 4,
+   "years": [
+    2021,
+    2023
+   ]
+  },
+  {
+   "kpId": "kp-011",
+   "subject": "普通心理学",
+   "chapter": "意识和注意",
+   "title": "注意认知理论",
+   "count": 1,
+   "importance": 5,
+   "years": [
+    2020
+   ]
+  },
+  {
+   "kpId": "kp-016",
+   "subject": "普通心理学",
+   "chapter": "知觉",
+   "title": "空间知觉",
+   "count": 1,
+   "importance": 5,
+   "years": [
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-034",
+   "subject": "普通心理学",
+   "chapter": "情绪情感",
+   "title": "表情",
+   "count": 1,
+   "importance": 2,
+   "years": [
+    2025
+   ]
+  },
+  {
+   "kpId": "kp-039",
+   "subject": "普通心理学",
+   "chapter": "动机需要意志",
+   "title": "意志",
+   "count": 1,
+   "importance": 5,
+   "years": [
+    2022
+   ]
+  },
+  {
+   "kpId": "kp-118",
+   "subject": "实验心理学",
+   "chapter": "主要心理学实验",
+   "title": "记忆实验",
+   "count": 1,
+   "importance": 5,
+   "years": [
+    2021
+   ]
+  },
+  {
+   "kpId": "kp-144",
+   "subject": "心理测量",
+   "chapter": "心理测量基本理论",
+   "title": "概化理论GT",
+   "count": 1,
+   "importance": 3,
+   "years": [
+    2023
+   ]
+  },
+  {
+   "kpId": "kp-146",
+   "subject": "心理测量",
+   "chapter": "心理测验及其应用",
+   "title": "测验等值",
+   "count": 1,
+   "importance": 3,
+   "years": [
+    2023
+   ]
+  },
+  {
+   "kpId": "kp-150",
+   "subject": "心理测量",
+   "chapter": "心理测验及其应用",
+   "title": "常用心理测验-智力",
+   "count": 1,
+   "importance": 5,
+   "years": [
+    2022
+   ]
+  }
+ ],
+ "generatedAt": "2026-08-19"
+}

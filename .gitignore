@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+.npmcache/
+
+# build output
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+
+# logs
+*.log
+npm-debug.log*
+build_log.txt
+preview_log.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+
+# 扫描/临时产物（保留原始资料在工作区，不入库）
+_pdf_extract/
+_scan_pdfs.py
+_dump_recitation.json
+_dump_points.json
